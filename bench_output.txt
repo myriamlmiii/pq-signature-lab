@@ -1,0 +1,9 @@
+scheme                      public key B   signature B   sign ms  verify ms
+ECDSA P-256                           64            72      0.03      0.080
+Ed25519                               32            64      0.04      0.119
+Lamport (one time)                 16384          8192       n/a      0.157
+WOTS w=16 (one time)                2144          2144      0.29      0.351
+Merkle h=4 (16 sigs)                  32          2276     10.85      0.359
+Merkle h=6 (64 sigs)                  32          2340     41.09      0.361
+
+Merkle sign time includes building the whole key tree (key generation). Lamport signing only reveals stored values, so no sign time is shown. Python, no tuning.
